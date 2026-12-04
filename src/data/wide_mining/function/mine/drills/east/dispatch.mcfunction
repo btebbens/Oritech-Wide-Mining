@@ -1,0 +1,1 @@
+execute if score @s .wide_mining.level matches 1 run function wide_mining:mine/drills/east/1

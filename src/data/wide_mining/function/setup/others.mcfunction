@@ -1,0 +1,19 @@
+scoreboard objectives add .wide_mining.level dummy
+scoreboard objectives add .wide_mining.player_id dummy
+scoreboard objectives add .wide_mining.target_owner dummy
+scoreboard objectives add .wide_mining.target_age dummy
+scoreboard objectives add .wide_mining.target_use dummy
+scoreboard players set $next .wide_mining.player_id 0
+scoreboard objectives add .wide_mining.used.minecraft_wooden_pickaxe minecraft.used:minecraft.wooden_pickaxe
+scoreboard objectives add .wide_mining.used.minecraft_stone_pickaxe minecraft.used:minecraft.stone_pickaxe
+scoreboard objectives add .wide_mining.used.minecraft_golden_pickaxe minecraft.used:minecraft.golden_pickaxe
+scoreboard objectives add .wide_mining.used.minecraft_iron_pickaxe minecraft.used:minecraft.iron_pickaxe
+scoreboard objectives add .wide_mining.used.minecraft_diamond_pickaxe minecraft.used:minecraft.diamond_pickaxe
+scoreboard objectives add .wide_mining.used.minecraft_netherite_pickaxe minecraft.used:minecraft.netherite_pickaxe
+scoreboard objectives add .wide_mining.used.minecraft_wooden_shovel minecraft.used:minecraft.wooden_shovel
+scoreboard objectives add .wide_mining.used.minecraft_stone_shovel minecraft.used:minecraft.stone_shovel
+scoreboard objectives add .wide_mining.used.minecraft_golden_shovel minecraft.used:minecraft.golden_shovel
+scoreboard objectives add .wide_mining.used.minecraft_iron_shovel minecraft.used:minecraft.iron_shovel
+scoreboard objectives add .wide_mining.used.minecraft_diamond_shovel minecraft.used:minecraft.diamond_shovel
+scoreboard objectives add .wide_mining.used.minecraft_netherite_shovel minecraft.used:minecraft.netherite_shovel
+scoreboard objectives add .wide_mining.used.oritech_hand_drill minecraft.used:oritech.hand_drill

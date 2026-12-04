@@ -1,0 +1,3 @@
+execute if items entity @s weapon.mainhand #minecraft:pickaxes unless items entity @s weapon.mainhand #wide_mining:supported_drills run function wide_mining:check/pickaxes/check_block
+execute if items entity @s weapon.mainhand #minecraft:shovels unless items entity @s weapon.mainhand #wide_mining:supported_drills run function wide_mining:check/shovels/check_block
+execute if items entity @s weapon.mainhand #wide_mining:supported_drills run function wide_mining:check/drills/check_block
